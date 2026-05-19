@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: linear-gradient(
+        135deg,
+        #FFF9D2,
+        #FFEBCC,
+        #BFDDF0
+    );
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+.container {
+    width: 900px;
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(10px);
+    border-radius: 6px;
+    padding: 35px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+h1 {
+    text-align: center;
+    color: #355070;
+    margin-bottom: 25px;
+}
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.tab-btn {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    background: #BFDDF0;
+    color: #355070;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tab-btn:hover,
+.tab-btn.active {
+    background: #8CC0EB;
+    color: white;
+}
+.input-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+input,
+select,
+textarea,
+button {
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    padding: 14px;
+    font-size: 15px;
+}
+input,
+select,
+textarea {
+    background: white;
+    border: 2px solid #BFDDF0;
+}
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #8CC0EB;
+}
+#addBtn,
+#saveNoteBtn {
+    background: #8CC0EB;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#addBtn:hover,
+#saveNoteBtn:hover {
+    background: #72b2e8;
+    transform: translateY(-2px);
+}
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.filter-buttons button {
+    background: #FFEBCC;
+    color: #355070;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.filter-buttons button:hover {
+    background: #8CC0EB;
+    color: white;
+}
+#taskList {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+li {
+    list-style: none;
+    background: #FFF9D2;
+    border-left: 8px solid #8CC0EB;
+    padding: 18px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+.task-info strong {
+    color: #355070;
+    font-size: 18px;
+}
+.task-info span {
+    display: block;
+    margin-top: 4px;
+    color: #5f6f81;
+    font-size: 14px;
+}
+.task-buttons {
+    display: flex;
+    gap: 10px;
+}
+.task-buttons button {
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.task-buttons button:first-child {
+    background: #8CC0EB;
+}
+.task-buttons button:last-child {
+    background: #f4a7a7;
+}
+.notes-input {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+textarea {
+    min-height: 120px;
+    resize: none;
+}
+#notesContainer {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.note-card {
+    background: #FFF9D2;
+    border-left: 8px solid #8CC0EB;
+    border-radius: 18px;
+    padding: 20px;
+}
+.note-card h3 {
+    color: #355070;
+    margin-bottom: 10px;
+}
+.note-card p {
+    color: #5f6f81;
+    white-space: pre-wrap;
+}
+.delete-note {
+    margin-top: 12px;
+    background: #f4a7a7;
+    color: white;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+.container {
+        width: 100%;
+    }
+    .input-section {
+        grid-template-columns: 1fr;
+    }
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Prep Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+      <h1>TaskTracker</h1>
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showSection('tasksSection')">
+                Tasks
+            </button>
+            <button class="tab-btn" onclick="showSection('notesSection')">
+                Notes
+            </button>
+        </div>
+        <div id="tasksSection">
+            <div class="input-section">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter task..."
+                >
+                <select id="category">
+                    <option value="Coding">Coding</option>
+                    <option value="Aptitude">Aptitude</option>
+                    <option value="Resume">Resume</option>
+                    <option value="Projects">Projects</option>
+                    <option value="Core Subjects">Core Subjects</option>
+                </select>
+                <input type="date" id="dueDate">
+                <button id="addBtn">
+                    Add Task
+                </button>
+            </div>
+            <div class="filter-buttons">
+                <button onclick="filterTasks('all')">
+                    All
+                </button>
+                <button onclick="filterTasks('pending')">
+                    Pending
+                </button>
+                <button onclick="filterTasks('completed')">
+                    Completed
+                </button>
+            </div>
+            <ul id="taskList"></ul>
+        </div>
+        <div id="notesSection" style="display: none;">
+            <div class="notes-input">
+                <input
+                    type="text"
+                    id="noteTitle"
+                    placeholder="Title"
+                >
+                <textarea
+                    id="noteContent"
+                    placeholder="Notes"
+                ></textarea>
+                <button id="saveNoteBtn">
+                    Save 
+                </button>
+            </div>
+            <div id="notesContainer"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
